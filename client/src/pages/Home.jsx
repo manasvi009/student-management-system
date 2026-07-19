@@ -51,7 +51,7 @@ function Home() {
       </button>
 </Link>
 
-<link to = "list-student">
+<Link to = "list-student">
            <button
              style={{padding: "10px 20px",
                 background: "orange",
@@ -63,7 +63,7 @@ function Home() {
              }}>
         List Student
       </button>
-</link>
+</Link>
     </div>
   );
 }
